@@ -1,11 +1,17 @@
 {
-  "version": "0.27.1",
+  "version": "0.28.0",
   "shell": 2,
-  "size": 11762791,
-  "sha256": "523d53dc58127f36c778cc5cd940a53e657d056adf051c2c5a4bd3a87f37b776",
+  "size": 11981733,
+  "sha256": "0e6d0ad3c9bf20c69afb6cbd13114aa3c1345981b60c382ae6acbcb54953e424",
   "notes": [
-    "قايمة الموديلات بقت تظهر كلها: كان أولها بيختفي فوق الشاشة لما الشباك يكون قصير. ونفس الإصلاح في قايمة «+» وقايمة يدوي وبلان وأوتوماتيك، وعلى التليفون",
-    "إصلاح شكل: علامة «ذاكرتي» الفاضية رجعت لحجمها، والفراغ اللي حوالين رقم الصرف في «الموديلات» اتشال"
+    "البرنامج كله بقى بالإنجليزي كمان: دوس اسمك تحت، أو افتح الإعدادات › عام › «اللغة». العربي زي ما هو، والتليفون ليه لغته لوحده",
+    "محادثاتك وملفاتك وذاكرتك ما بتتترجمش. وردود MORVEX نفسها لسه مش متظبّطة على الإنجليزي، ودي في التحديث الجاي",
+    "إصلاح شكل: مفتاح التشغيل في الشباك الضيق، وكارت التعديل في مساحة الشغل"
   ],
-  "url": "files/MORVEX-update-0.27.1.asar"
+  "notesEn": [
+    "The whole app is now available in English: press your name at the bottom, or open Settings › General › Language. Arabic stays as it was, and your phone keeps its own language",
+    "Your chats, files and memory are not translated. MORVEX's own replies are not tuned for English yet. That comes in the next update",
+    "Layout fixes: the on switch in narrow windows, and the edit card in workspaces"
+  ],
+  "url": "files/MORVEX-update-0.28.0.asar"
 }
