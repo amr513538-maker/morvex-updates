@@ -1,17 +1,19 @@
 {
-  "version": "0.28.0",
+  "version": "0.29.0",
   "shell": 2,
-  "size": 11981733,
-  "sha256": "0e6d0ad3c9bf20c69afb6cbd13114aa3c1345981b60c382ae6acbcb54953e424",
+  "size": 12150724,
+  "sha256": "90262c1e36dedfe47f7167d3a36452490590f5727f56850c5481da8594c85301",
   "notes": [
-    "البرنامج كله بقى بالإنجليزي كمان: دوس اسمك تحت، أو افتح الإعدادات › عام › «اللغة». العربي زي ما هو، والتليفون ليه لغته لوحده",
-    "محادثاتك وملفاتك وذاكرتك ما بتتترجمش. وردود MORVEX نفسها لسه مش متظبّطة على الإنجليزي، ودي في التحديث الجاي",
-    "إصلاح شكل: مفتاح التشغيل في الشباك الضيق، وكارت التعديل في مساحة الشغل"
+    "MORVEX بقى يرد بلغتك: اكتب إنجليزي يرد إنجليزي، والملفات والكروت بنفس اللغة. العربي زي ما هو",
+    "الصوت والمكالمة بالإنجليزي كمان: الأرقام والتواريخ بتتقال صح، والمايك بيكتب اللغة اللي اتكلمت بيها",
+    "أسامي الملفات زي server.js بقت تتقري صح في الردود العربي",
+    "لو البرنامج بالإنجليزي: مراجعة الـ KPI، والقواعد المقترحة، وعينة الصوت بقوا بالإنجليزي"
   ],
   "notesEn": [
-    "The whole app is now available in English: press your name at the bottom, or open Settings › General › Language. Arabic stays as it was, and your phone keeps its own language",
-    "Your chats, files and memory are not translated. MORVEX's own replies are not tuned for English yet. That comes in the next update",
-    "Layout fixes: the on switch in narrow windows, and the edit card in workspaces"
+    "MORVEX now replies in your language: write in English and it answers in English, with files and cards to match. Arabic works as before",
+    "Voice and calls work in English too: numbers and dates are read correctly, and the mic writes the language you speak",
+    "File names such as server.js are now read correctly in Arabic replies",
+    "With the app in English: the KPI review, suggested rules and voice sample are now in English"
   ],
-  "url": "files/MORVEX-update-0.28.0.asar"
+  "url": "files/MORVEX-update-0.29.0.asar"
 }
