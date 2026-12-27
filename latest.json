@@ -1,17 +1,17 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "shell": 2,
-  "size": 12323868,
-  "sha256": "27fc4c68a2714fa5bced126d8431004f7c6cb4130431b988a99bc8777cdb0637",
+  "size": 12359747,
+  "sha256": "2a711c6d4bbee85b0176a4d2dbd94cca9262a1e2c6e6130ed5db7bc63d2b3ff2",
   "notes": [
-    "من التليفون: صوّر أو ابعت صور وفيديو وملفات من زرار «+»، ولو الشبكة قطعت الرفع بيكمّل من مكانه",
-    "نزّل ملفات MORVEX وصوره على التليفون من الكارت على طول",
-    "الفيديو بيتجهّز على التليفون نفسه، وبيوصل للاب الصور والصوت بس"
+    "مراجعة ورق الإنتاج من التليفون: الصورة فوق والجدول تحتها، وتقدر تكبّر الصورة وتلفّها",
+    "وانت بتكتب بيفضل سطر واحد قدامك ومعاه لوحة أرقام: اكتب 846 وتبقى 8:46",
+    "اللي بتكتبه بيتحفظ مع كل سطر، حتى لو الشاشة قفلت"
   ],
   "notesEn": [
-    "From your phone: take a photo, or send photos, videos and files with the + button. If the network drops, the upload picks up where it stopped",
-    "Download the files and images MORVEX makes to your phone, right from the card",
-    "Videos are prepared on the phone itself. Only the frames and the sound reach the laptop"
+    "Review the production paper on your phone: the photo on top and the table below. You can zoom and rotate the photo",
+    "While you type, one row stays in front of you with a number pad: type 846 and it becomes 8:46",
+    "Your entries are saved row by row, even if the screen locks"
   ],
-  "url": "files/MORVEX-update-0.30.0.asar"
+  "url": "files/MORVEX-update-0.31.0.asar"
 }
