@@ -1,17 +1,17 @@
 {
-  "version": "0.29.1",
+  "version": "0.30.0",
   "shell": 2,
-  "size": 12262283,
-  "sha256": "15352143f696e3b92f98b385671048c02c62704a7620873865d8df0536e49445",
+  "size": 12323868,
+  "sha256": "27fc4c68a2714fa5bced126d8431004f7c6cb4130431b988a99bc8777cdb0637",
   "notes": [
-    "«تصحيحاتي» بقت تكشف أسامي الناس أحسن: من أي مكان في المعلومة، وبأي إملا، وبالعربي والإنجليزي",
-    "«بدّلها بكلام عام» بتبدّل الاسم لوحده، ومن غير ما تبوّظ الكلام اللي حواليه",
-    "قاعدة «اسمه» المقترحة بقت أقوى، وعينة الصوت العربي اتسجّلت من جديد"
+    "من التليفون: صوّر أو ابعت صور وفيديو وملفات من زرار «+»، ولو الشبكة قطعت الرفع بيكمّل من مكانه",
+    "نزّل ملفات MORVEX وصوره على التليفون من الكارت على طول",
+    "الفيديو بيتجهّز على التليفون نفسه، وبيوصل للاب الصور والصوت بس"
   ],
   "notesEn": [
-    "My corrections is better at spotting people's names: anywhere in a note, in any spelling, in Arabic and English",
-    "Replacing a name with general words now changes only the name, not the text around it",
-    "The suggested “Its name” rule is stronger, and the Arabic voice sample has been re-recorded"
+    "From your phone: take a photo, or send photos, videos and files with the + button. If the network drops, the upload picks up where it stopped",
+    "Download the files and images MORVEX makes to your phone, right from the card",
+    "Videos are prepared on the phone itself. Only the frames and the sound reach the laptop"
   ],
-  "url": "files/MORVEX-update-0.29.1.asar"
+  "url": "files/MORVEX-update-0.30.0.asar"
 }
