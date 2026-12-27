@@ -1,19 +1,17 @@
 {
-  "version": "0.29.0",
+  "version": "0.29.1",
   "shell": 2,
-  "size": 12150724,
-  "sha256": "90262c1e36dedfe47f7167d3a36452490590f5727f56850c5481da8594c85301",
+  "size": 12262283,
+  "sha256": "15352143f696e3b92f98b385671048c02c62704a7620873865d8df0536e49445",
   "notes": [
-    "MORVEX بقى يرد بلغتك: اكتب إنجليزي يرد إنجليزي، والملفات والكروت بنفس اللغة. العربي زي ما هو",
-    "الصوت والمكالمة بالإنجليزي كمان: الأرقام والتواريخ بتتقال صح، والمايك بيكتب اللغة اللي اتكلمت بيها",
-    "أسامي الملفات زي server.js بقت تتقري صح في الردود العربي",
-    "لو البرنامج بالإنجليزي: مراجعة الـ KPI، والقواعد المقترحة، وعينة الصوت بقوا بالإنجليزي"
+    "«تصحيحاتي» بقت تكشف أسامي الناس أحسن: من أي مكان في المعلومة، وبأي إملا، وبالعربي والإنجليزي",
+    "«بدّلها بكلام عام» بتبدّل الاسم لوحده، ومن غير ما تبوّظ الكلام اللي حواليه",
+    "قاعدة «اسمه» المقترحة بقت أقوى، وعينة الصوت العربي اتسجّلت من جديد"
   ],
   "notesEn": [
-    "MORVEX now replies in your language: write in English and it answers in English, with files and cards to match. Arabic works as before",
-    "Voice and calls work in English too: numbers and dates are read correctly, and the mic writes the language you speak",
-    "File names such as server.js are now read correctly in Arabic replies",
-    "With the app in English: the KPI review, suggested rules and voice sample are now in English"
+    "My corrections is better at spotting people's names: anywhere in a note, in any spelling, in Arabic and English",
+    "Replacing a name with general words now changes only the name, not the text around it",
+    "The suggested “Its name” rule is stronger, and the Arabic voice sample has been re-recorded"
   ],
-  "url": "files/MORVEX-update-0.29.0.asar"
+  "url": "files/MORVEX-update-0.29.1.asar"
 }
